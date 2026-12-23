@@ -184,6 +184,6 @@ It is not affiliated with Apple, Spotify, YouTube or Google.
 
 ## License
 
-**Free for personal use, all rights reserved.** You can download Platine and use it at home for free. You can't copy or reuse its code or design, modify it, redistribute it, or publish your own version without written permission. Its source code isn't published. The full text is in [LICENSE](LICENSE).
+**Free for personal use, all rights reserved.** You can download Platine and use it at home for free. You can't copy or reuse its code or design, modify it, redistribute it, or publish your own version without written permission. Its [source code](https://github.com/etherka01/platine-code) is public so that anyone can read it, but it isn't open source. The full text is in [LICENSE](LICENSE).
 
 Platine relies on [FFmpeg](https://ffmpeg.org), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [Electron](https://www.electronjs.org), [Inter](https://rsms.me/inter/) and the iPod research of the [libgpod](https://sourceforge.net/projects/gtkpod/) community, each under its own license: see [THIRD_PARTY.md](THIRD_PARTY.md).
