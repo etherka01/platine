@@ -21,6 +21,6 @@ body:
   - type: input
     attributes:
       label: Platine version and system / Version et système
-      placeholder: Platine 1.12.0, Windows 11
+      placeholder: Platine 1.13.0, Windows 11
     validations:
       required: true
