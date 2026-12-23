@@ -1,0 +1,32 @@
+Platine License
+Copyright (c) 2026 etherka01. All rights reserved.
+
+Platine is free to use, but it is not open source.
+
+You may
+- download, install and use Platine, free of charge, for your own personal,
+  non-commercial purposes;
+- share a link to its official page.
+
+Without prior written permission from the copyright holder, you may not
+- copy, reuse or adapt its source code, design, texts or images, in whole or in
+  part, in another project;
+- modify Platine, or create and distribute works based on it;
+- publish, redistribute, host, sell, rent or sublicense Platine, modified or not;
+- present Platine, or a version of it, as your own work.
+
+Making this repository visible grants no other right than those above and those
+GitHub's Terms of Service give to its users. Nothing here limits rights that the
+law gives you and that cannot be waived.
+
+Third-party components keep their own licenses, listed in THIRD_PARTY.md. This
+license does not restrict the rights those licenses give you over them.
+
+You are responsible for how you use Platine, and for having the right to copy
+the music you use it with.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, THE
+COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

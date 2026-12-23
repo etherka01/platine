@@ -1,0 +1,189 @@
+<div align="center">
+
+<img src="docs/images/icon.png" width="128" alt="">
+
+# Platine
+
+**Burn CDs, fill old iPods, copy MP3s and record cassettes, straight from your playlists.**
+
+[Download](#download) · [Quick start](#quick-start) · [What you need](#what-you-need) · [Help](#help)
+
+**English** · [Français](README.fr.md)
+
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-1d1d1f)
+![macOS 13 or later](https://img.shields.io/badge/macOS-13%2B-1d1d1f)
+![Free for personal use](https://img.shields.io/badge/free-for%20personal%20use-1d1d1f)
+
+<img src="docs/images/home-en.png" width="860" alt="Platine's home screen: drop your music on a large CD">
+
+</div>
+
+Platine takes a playlist, or a folder of your own music, and puts it on the device you want to listen to it on. It finds each track, evens out the volume, keeps an eye on the space left and guides you through the rest. No account, no ads, no tracking.
+
+## What it does
+
+| | |
+| --- | --- |
+| **CD** | Real audio CDs that play in any CD player. Tracks are spread over as many discs as needed, with a printable cover, back and spines. |
+| **iPod** | Writes songs, artwork and the playlist to click-wheel iPods, without going through iTunes. What was already on the iPod stays there. |
+| **MP3** | Tagged 320 kbps files with artwork, in a folder, on a USB drive, a memory card or an external disk. |
+| **Cassette** | Splits the playlist over two sides, helps you set the level, counts you in, and prints the J-card. |
+
+And along the way:
+
+- Plays the whole CD or tape before you make it, exactly as it will sound.
+- Same volume for every track, silences trimmed. Full albums keep their own dynamics.
+- Sorts tracks by energy: build-up, wave or wind-down.
+- Keeps every burned CD on a shelf, ready to burn again.
+- In English and French, light and dark.
+
+<table>
+  <tr>
+    <td><img src="docs/images/playlist-en.png" alt="A playlist and its CD"></td>
+    <td><img src="docs/images/burn-en.png" alt="A CD being burned"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/cover-en.png" alt="Designing the cover"></td>
+    <td><img src="docs/images/jcard-en.png" alt="The cassette J-card, unfolded"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/ipod-en.png" alt="Filling an iPod"></td>
+    <td><img src="docs/images/cassette-en.png" alt="Recording a cassette"></td>
+  </tr>
+</table>
+
+## Download
+
+| System | File | Requirements |
+| --- | --- | --- |
+| **Windows** | [`Platine-Setup-….exe`](https://github.com/etherka01/platine/releases/latest) on the Releases page | Windows 10 or 11, 64-bit, about 600 MB free |
+| **macOS** | [`Platine-…-arm64.dmg`](https://github.com/etherka01/platine/releases/latest) on the same page | macOS 13 or later, Apple silicon (M1 or newer), about 400 MB free |
+
+### On Windows
+
+1. Open the [latest release](https://github.com/etherka01/platine/releases/latest) and download the `.exe` file under **Assets**.
+2. Run it, pick your language and click **Install**. No administrator rights needed, and nothing else to install.
+3. Platine is on your desktop and in the Start menu.
+
+> [!NOTE]
+> The installer isn't signed yet, so Windows may show “Windows protected your PC”. Click **More info**, then **Run anyway**. Each release lists the file's SHA-256 fingerprint if you want to check it first.
+
+When a new version is out, an **Update** button appears in Platine: it downloads, installs and reopens by itself. To uninstall, use **Settings › Apps**. Your playlists and MP3s are kept in both cases.
+
+### On a Mac
+
+1. Open the [latest release](https://github.com/etherka01/platine/releases/latest) and download the `.dmg` file under **Assets**.
+2. Open it and drag **Platine** onto **Applications**.
+3. Open Platine. macOS stops it the first time: allow it as shown below.
+
+> [!IMPORTANT]
+> **macOS shows a warning the first time. That's expected.** It says Apple could not verify that Platine is free of malware. It doesn't mean anything was found: you get this message with every app whose developer doesn't pay for an Apple certificate. To allow Platine:
+>
+> 1. In the warning, click **Done**, not *Move to Trash*.
+> 2. Open **System Settings › Privacy & Security** and scroll down to **Security**.
+> 3. Next to the message about Platine, click **Open Anyway**. The button only stays for about an hour: if you don't see it, open Platine again and come back.
+> 4. Confirm with **Open Anyway**, and enter your Mac password if asked.
+>
+> You only have to do it once. Apple explains it [on this page](https://support.apple.com/en-us/102445).
+
+macOS may also ask for access to a folder or a USB drive the first time you use one.
+
+When a new version is out, an **Update** button appears in Platine. If macOS refuses the replacement, drag the newer version over the old one. To uninstall, move Platine to the Trash. Your playlists and MP3s are kept in both cases.
+
+## Quick start
+
+1. **Get your playlist as a CSV file.** For Spotify, open [Exportify](https://exportify.app), sign in and click **Export** next to the playlist. Files from [TuneMyMusic](https://www.tunemymusic.com) work too.
+   **No playlist?** Skip this step and use your own files: MP3, FLAC, WAV, M4A, OGG and others.
+2. **Pick a device** at the top of the home screen: CD, iPod, MP3 or Cassette.
+3. **Drop the CSV file or your music folder** onto the window.
+4. **Tick the tracks you want**, click **Select all**, or let Platine fill the disc. Tracks marked *To check* are the ones it isn't sure about: listen and pick the right version.
+5. **Click the main button**, bottom right, and follow along.
+
+## What you need
+
+| To make… | You need |
+| --- | --- |
+| A CD | A USB **CD/DVD burner** (a plain reader can't burn) and blank 80-minute **CD-R** discs. Avoid CD-RW and DVDs, many players can't read them. |
+| An iPod | Its USB cable. On Windows, keep iTunes closed while copying. See the models below. |
+| MP3s | Nothing. Optionally a USB drive or a memory card. |
+| A cassette | A tape deck with a **REC** button, a **3.5 mm to 2 RCA** cable, and a blank C60 or C90 tape. |
+| A cover | A printer set to **100%**, without fitting to the page. |
+
+<details>
+<summary><b>Which iPods are supported?</b></summary>
+
+| Supported | Not supported |
+| --- | --- |
+| Click-wheel iPods from the 2nd generation to the classic | iPod nano 5th, 6th and 7th generation |
+| iPod mini and iPod photo | iPod shuffle |
+| iPod nano, 1st to 4th generation | iPod touch and iPhone |
+
+On Windows the iPod must be formatted for Windows (FAT32). A Mac reads both formats, but the iPod has to show up as a disk: select it in the Finder and turn on **Manually manage music, movies, and TV shows**.
+
+Before its first change, Platine saves the iPod's library, and can put everything back as it was.
+
+</details>
+
+## Where things are
+
+| | Windows | Mac |
+| --- | --- | --- |
+| MP3s, covers and J-cards | `Music\Platine`, or the folder you choose | `Music/Platine`, or the folder you choose |
+| Playlists and settings | `%APPDATA%\Platine` | `~/Library/Application Support/Platine` |
+| The application | `%LOCALAPPDATA%\Programs\Platine` | `Applications` |
+
+## Help
+
+<details>
+<summary><b>Windows blocks the installer</b></summary>
+
+Click **More info**, then **Run anyway**. It happens with every new application that isn't signed with a paid certificate.
+</details>
+
+<details>
+<summary><b>macOS refuses to open Platine</b></summary>
+
+It isn't the firewall, and nothing is wrong with your download. Try to open Platine, click **Done**, then go to **System Settings › Privacy & Security**, scroll down to **Security** and click **Open Anyway**. The button disappears after about an hour: open Platine again to bring it back. All the steps are [here](#on-a-mac).
+</details>
+
+<details>
+<summary><b>My burner isn't detected</b></summary>
+
+Plug it directly into the computer rather than into a hub, and check that the model really says “writer” or “burner”. Close any other burning software.
+</details>
+
+<details>
+<summary><b>A track is the wrong version, or can't be found</b></summary>
+
+Click its status in the list. You can compare versions, search with other words, paste a link, or use a file from your computer. Dropping an audio file onto a track also replaces it.
+</details>
+
+<details>
+<summary><b>Downloads stop with “YouTube is asking for a break”</b></summary>
+
+YouTube limits how much can be fetched in a short time. Platine waits and resumes by itself.
+</details>
+
+<details>
+<summary><b>How do I change the language?</b></summary>
+
+Click the playlist's name, then **Français** or **English**. On the very first screen, the button is at the top left.
+</details>
+
+Still stuck? [Open an issue](https://github.com/etherka01/platine/issues/new/choose) with your version of Platine, your system and what you see on screen.
+
+## Project status
+
+The software side is covered by automated tests, but **some features still need to be confirmed on real hardware**. Burning has been tested with a simulated drive, and iPod support against genuine library files, not with a physical burner or iPod. The same goes for USB drives, tape decks and printed covers. If you try one, tell us how it went: nothing helps more.
+
+## Legal
+
+Platine is a personal tool. **Only use it with music you have the right to copy**: your own recordings, music you bought, or freely licensed music. Copyright law differs between countries, and downloading from a website may go against its terms of use, YouTube's included. How you use Platine is your responsibility. Platine doesn't remove any copy protection.
+
+It is not affiliated with Apple, Spotify, YouTube or Google.
+
+## License
+
+**Free for personal use, all rights reserved.** You can download Platine and use it at home for free. You can't copy or reuse its code or design, modify it, redistribute it, or publish your own version without written permission. Its source code isn't published. The full text is in [LICENSE](LICENSE).
+
+Platine relies on [FFmpeg](https://ffmpeg.org), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [Electron](https://www.electronjs.org), [Inter](https://rsms.me/inter/) and the iPod research of the [libgpod](https://sourceforge.net/projects/gtkpod/) community, each under its own license: see [THIRD_PARTY.md](THIRD_PARTY.md).

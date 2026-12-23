@@ -1,0 +1,189 @@
+<div align="center">
+
+<img src="docs/images/icon.png" width="128" alt="">
+
+# Platine
+
+**Grave des CD, remplis de vieux iPod, copie des MP3 et enregistre des cassettes, directement depuis tes playlists.**
+
+[Télécharger](#télécharger) · [Premiers pas](#premiers-pas) · [Ce qu’il te faut](#ce-quil-te-faut) · [Aide](#aide)
+
+[English](README.md) · **Français**
+
+![Windows 10 et 11](https://img.shields.io/badge/Windows-10%20%7C%2011-1d1d1f)
+![macOS 13 ou plus récent](https://img.shields.io/badge/macOS-13%2B-1d1d1f)
+![Gratuit pour un usage personnel](https://img.shields.io/badge/gratuit-usage%20personnel-1d1d1f)
+
+<img src="docs/images/home-fr.png" width="860" alt="L’accueil de Platine : glisse ta musique sur un grand CD">
+
+</div>
+
+Platine prend une playlist, ou un dossier de tes propres musiques, et la met sur l’appareil où tu veux l’écouter. Elle retrouve chaque titre, met tout au même volume, surveille la place qui reste et te guide pour la suite. Sans compte, sans publicité, sans pistage.
+
+## Ce qu’elle fait
+
+| | |
+| --- | --- |
+| **CD** | De vrais CD audio, lisibles par n’importe quelle platine. Les titres se répartissent sur autant de disques qu’il faut, avec une pochette à imprimer : devant, dos et tranches. |
+| **iPod** | Met les titres, les pochettes et la playlist sur les iPod à molette, sans passer par iTunes. Ce qui était déjà sur l’iPod y reste. |
+| **MP3** | Des fichiers en 320 kbit/s, avec étiquettes et pochette, dans un dossier, sur une clé USB, une carte mémoire ou un disque externe. |
+| **Cassette** | Répartit la playlist sur deux faces, t’aide à régler le niveau, lance le compte à rebours et imprime la jaquette. |
+
+Et en chemin :
+
+- Tu écoutes le CD ou la cassette en entier avant de les faire, exactement comme ils sonneront.
+- Même volume pour tous les titres, silences coupés. Un album entier garde sa dynamique.
+- Rangement par énergie : montée, vague ou descente.
+- Chaque CD gravé reste sur une étagère, prêt à être regravé.
+- En français et en anglais, clair et sombre.
+
+<table>
+  <tr>
+    <td><img src="docs/images/playlist-fr.png" alt="Une playlist et son CD"></td>
+    <td><img src="docs/images/burn-fr.png" alt="Un CD en train d’être gravé"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/cover-fr.png" alt="La création de la pochette"></td>
+    <td><img src="docs/images/jcard-fr.png" alt="La jaquette de cassette, dépliée"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/ipod-fr.png" alt="Remplir un iPod"></td>
+    <td><img src="docs/images/cassette-fr.png" alt="Enregistrer une cassette"></td>
+  </tr>
+</table>
+
+## Télécharger
+
+| Système | Fichier | Il faut |
+| --- | --- | --- |
+| **Windows** | [`Platine-Setup-….exe`](https://github.com/etherka01/platine/releases/latest), sur la page des versions | Windows 10 ou 11, 64 bits, environ 600 Mo libres |
+| **macOS** | [`Platine-…-arm64.dmg`](https://github.com/etherka01/platine/releases/latest), sur la même page | macOS 13 ou plus récent, puce Apple (M1 ou plus récente), environ 400 Mo libres |
+
+### Sur Windows
+
+1. Ouvre la [dernière version](https://github.com/etherka01/platine/releases/latest) et télécharge le fichier `.exe`, sous **Assets**.
+2. Lance-le, choisis ta langue et clique sur **Installer**. Pas besoin de droits d’administrateur, et rien d’autre à installer.
+3. Platine est sur ton bureau et dans le menu Démarrer.
+
+> [!NOTE]
+> L’installeur n’est pas encore signé : Windows peut afficher « Windows a protégé votre ordinateur ». Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. Chaque version indique l’empreinte SHA-256 du fichier, si tu veux la vérifier avant.
+
+Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Platine : elle se télécharge, s’installe et se rouvre toute seule. Pour désinstaller, passe par **Paramètres › Applications**. Dans les deux cas, tes playlists et tes MP3 sont gardés.
+
+### Sur Mac
+
+1. Ouvre la [dernière version](https://github.com/etherka01/platine/releases/latest) et télécharge le fichier `.dmg`, sous **Assets**.
+2. Ouvre-le et glisse **Platine** sur **Applications**.
+3. Ouvre Platine. La première fois, macOS la bloque : autorise-la comme ci-dessous.
+
+> [!IMPORTANT]
+> **La première fois, macOS affiche un avertissement. C’est normal.** Il dit qu’Apple n’a pas pu confirmer que Platine ne contenait pas de logiciel malveillant. Ça ne veut pas dire qu’il en a trouvé un : ce message sort pour toutes les applications dont l’auteur ne paie pas de certificat à Apple. Pour autoriser Platine :
+>
+> 1. Dans l’avertissement, clique sur **Terminé**, pas sur *Placer dans la corbeille*.
+> 2. Ouvre **Réglages Système › Confidentialité et sécurité** et descends jusqu’à **Sécurité**.
+> 3. À côté du message qui parle de Platine, clique sur **Ouvrir quand même**. Ce bouton ne reste qu’une heure environ : si tu ne le vois pas, rouvre Platine et reviens.
+> 4. Confirme avec **Ouvrir quand même**, et tape le mot de passe de ton Mac s’il le demande.
+>
+> C’est à faire une seule fois. Apple l’explique [sur cette page](https://support.apple.com/fr-fr/102445).
+
+macOS peut aussi te demander l’accès à un dossier ou à une clé USB, la première fois que tu t’en sers.
+
+Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Platine. Si macOS refuse le remplacement, glisse la nouvelle version par-dessus l’ancienne. Pour désinstaller, mets Platine à la corbeille. Dans les deux cas, tes playlists et tes MP3 sont gardés.
+
+## Premiers pas
+
+1. **Récupère ta playlist en fichier CSV.** Pour Spotify, ouvre [Exportify](https://exportify.app), connecte-toi et clique sur **Export** à côté de la playlist. Les fichiers de [TuneMyMusic](https://www.tunemymusic.com) marchent aussi.
+   **Pas de playlist ?** Passe cette étape et prends tes propres fichiers : MP3, FLAC, WAV, M4A, OGG et d’autres.
+2. **Choisis un appareil** en haut de l’accueil : CD, iPod, MP3 ou Cassette.
+3. **Glisse le fichier CSV ou ton dossier de musiques** dans la fenêtre.
+4. **Coche les titres que tu veux**, clique sur **Tout sélectionner**, ou laisse Platine remplir le disque. Les titres marqués *À vérifier* sont ceux où elle hésite : écoute, et choisis la bonne version.
+5. **Clique sur le bouton principal**, en bas à droite, et laisse-toi guider.
+
+## Ce qu’il te faut
+
+| Pour faire… | Il te faut |
+| --- | --- |
+| Un CD | Un **graveur CD/DVD** USB (un simple lecteur ne grave pas) et des **CD-R** vierges de 80 minutes. Évite les CD-RW et les DVD, beaucoup de platines ne les lisent pas. |
+| Un iPod | Son câble USB. Sous Windows, garde iTunes fermé pendant la copie. Les modèles sont plus bas. |
+| Des MP3 | Rien. Une clé USB ou une carte mémoire, si tu veux. |
+| Une cassette | Une platine avec une touche **REC**, un câble **mini-jack vers 2 RCA**, et une cassette vierge C60 ou C90. |
+| Une pochette | Une imprimante réglée à **100 %**, sans ajuster à la page. |
+
+<details>
+<summary><b>Quels iPod sont pris en charge ?</b></summary>
+
+| Pris en charge | Non pris en charge |
+| --- | --- |
+| Les iPod à molette, de la 2e génération au classic | iPod nano de 5e, 6e et 7e génération |
+| iPod mini et iPod photo | iPod shuffle |
+| iPod nano, de la 1re à la 4e génération | iPod touch et iPhone |
+
+Sous Windows, l’iPod doit être formaté pour Windows (FAT32). Un Mac lit les deux formats, mais l’iPod doit apparaître comme un disque : choisis-le dans le Finder et active la gestion manuelle de la musique.
+
+Avant sa première modification, Platine garde une copie de la bibliothèque de l’iPod, et sait tout remettre comme avant.
+
+</details>
+
+## Où sont les fichiers
+
+| | Windows | Mac |
+| --- | --- | --- |
+| MP3, pochettes et jaquettes | `Musique\Platine`, ou le dossier de ton choix | `Musique/Platine`, ou le dossier de ton choix |
+| Playlists et réglages | `%APPDATA%\Platine` | `~/Library/Application Support/Platine` |
+| L’application | `%LOCALAPPDATA%\Programs\Platine` | `Applications` |
+
+## Aide
+
+<details>
+<summary><b>Windows bloque l’installeur</b></summary>
+
+Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. C’est le cas de toute nouvelle application qui n’est pas signée avec un certificat payant.
+</details>
+
+<details>
+<summary><b>macOS refuse d’ouvrir Platine</b></summary>
+
+Ce n’est pas le pare-feu, et ton téléchargement n’a rien. Essaie d’ouvrir Platine, clique sur **Terminé**, puis va dans **Réglages Système › Confidentialité et sécurité**, descends jusqu’à **Sécurité** et clique sur **Ouvrir quand même**. Ce bouton disparaît au bout d’une heure environ : rouvre Platine pour le faire revenir. Toutes les étapes sont [ici](#sur-mac).
+</details>
+
+<details>
+<summary><b>Mon graveur n’est pas reconnu</b></summary>
+
+Branche-le directement sur l’ordinateur plutôt que sur un multiprise USB, et vérifie que le modèle est bien un « graveur ». Ferme les autres logiciels de gravure.
+</details>
+
+<details>
+<summary><b>Un titre n’est pas la bonne version, ou reste introuvable</b></summary>
+
+Clique sur son état dans la liste. Tu peux comparer les versions, chercher avec d’autres mots, coller un lien, ou prendre un fichier de ton ordinateur. Déposer un fichier audio sur un titre le remplace aussi.
+</details>
+
+<details>
+<summary><b>« YouTube demande une pause »</b></summary>
+
+YouTube limite ce qu’on peut récupérer en peu de temps. Platine attend, puis reprend toute seule.
+</details>
+
+<details>
+<summary><b>Comment changer de langue ?</b></summary>
+
+Clique sur le nom de la playlist, puis sur **English** ou **Français**. Sur le tout premier écran, le bouton est en haut à gauche.
+</details>
+
+Toujours bloqué ? [Ouvre un ticket](https://github.com/etherka01/platine/issues/new/choose) avec ta version de Platine, ton système et ce que tu vois à l’écran.
+
+## Où en est le projet
+
+La partie logicielle est couverte par des tests automatiques, mais **certaines fonctions restent à confirmer avec du vrai matériel**. La gravure a été essayée avec un graveur simulé, et l’iPod avec de vrais fichiers de bibliothèque, pas avec un graveur ni un iPod branchés. Même chose pour les clés USB, les platines cassette et les pochettes imprimées. Si tu essaies, raconte-nous : rien n’aide davantage.
+
+## Le droit
+
+Platine est un outil personnel. **Ne l’utilise qu’avec de la musique que tu as le droit de copier** : tes propres enregistrements, de la musique achetée, ou sous licence libre. Le droit d’auteur varie d’un pays à l’autre, et télécharger depuis un site peut aller contre ses conditions d’utilisation, celles de YouTube comprises. L’usage que tu fais de Platine relève de ta responsabilité. Platine ne retire aucune protection contre la copie.
+
+Elle n’est liée ni à Apple, ni à Spotify, ni à YouTube, ni à Google.
+
+## Licence
+
+**Gratuit pour un usage personnel, tous droits réservés.** Tu peux télécharger Platine et t’en servir chez toi gratuitement. Tu ne peux pas copier ni réutiliser son code ou son design, la modifier, la redistribuer, ni publier ta propre version sans autorisation écrite. Son code source n’est pas publié. Le texte complet est dans [LICENSE](LICENSE).
+
+Platine s’appuie sur [FFmpeg](https://ffmpeg.org), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [Electron](https://www.electronjs.org), [Inter](https://rsms.me/inter/) et les recherches de la communauté [libgpod](https://sourceforge.net/projects/gtkpod/) sur l’iPod, chacun sous sa propre licence : voir [THIRD_PARTY.md](THIRD_PARTY.md).

@@ -1,0 +1,26 @@
+name: Something doesn't work / Un problème
+description: Report a bug, in English or French. Signale un problème, en anglais ou en français.
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened? / Que s'est-il passé ?
+      description: What you did, what you expected, what you saw. A screenshot helps.
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Device / Appareil
+      options: [CD, iPod, MP3 / USB, Cassette, Cover or J-card / Pochette ou jaquette, Installation, Other / Autre]
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Hardware / Matériel
+      description: Burner, iPod or tape deck model, if any.
+  - type: input
+    attributes:
+      label: Platine version and system / Version et système
+      placeholder: Platine 1.12.0, Windows 11
+    validations:
+      required: true

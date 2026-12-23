@@ -1,0 +1,14 @@
+name: It worked! / Ça marche !
+description: Tell us which burner, iPod, drive or tape deck you tried. Raconte ce que tu as essayé.
+labels: [hardware]
+body:
+  - type: input
+    attributes:
+      label: Hardware / Matériel
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: How did it go? / Comment ça s'est passé ?
+    validations:
+      required: true
