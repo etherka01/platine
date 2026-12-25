@@ -56,12 +56,12 @@ And along the way:
 
 | System | File | Requirements |
 | --- | --- | --- |
-| **Windows** | [`Platine-Setup-….exe`](https://github.com/etherka01/platine/releases/latest) on the Releases page | Windows 10 or 11, 64-bit, about 600 MB free |
-| **macOS** | [`Platine-…-arm64.dmg`](https://github.com/etherka01/platine/releases/latest) on the same page | macOS 13 or later, Apple silicon (M1 or newer), about 400 MB free |
+| **Windows** | [`Platine-Setup-Windows.exe`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Windows.exe) | Windows 10 or 11, 64-bit, about 600 MB free |
+| **macOS** | [`Platine-Setup-Mac.dmg`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Mac.dmg) | macOS 13 or later, Apple silicon (M1 or newer), about 400 MB free |
 
 ### On Windows
 
-1. Open the [latest release](https://github.com/etherka01/platine/releases/latest) and download the `.exe` file under **Assets**.
+1. Download [`Platine-Setup-Windows.exe`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Windows.exe).
 2. Run it, pick your language and click **Install**. No administrator rights needed, and nothing else to install.
 3. Platine is on your desktop and in the Start menu.
 
@@ -72,7 +72,7 @@ When a new version is out, an **Update** button appears in Platine: it downloads
 
 ### On a Mac
 
-1. Open the [latest release](https://github.com/etherka01/platine/releases/latest) and download the `.dmg` file under **Assets**.
+1. Download [`Platine-Setup-Mac.dmg`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Mac.dmg).
 2. Open it and drag **Platine** onto **Applications**.
 3. Open Platine. macOS stops it the first time: allow it as shown below.
 
@@ -184,6 +184,6 @@ It is not affiliated with Apple, Spotify, YouTube or Google.
 
 ## License
 
-**Free for personal use, all rights reserved.** You can download Platine and use it at home for free. You can't copy or reuse its code or design, modify it, redistribute it, or publish your own version without written permission. Its [source code](https://github.com/etherka01/platine-code) is public so that anyone can read it, but it isn't open source. The full text is in [LICENSE](LICENSE).
+**Free for personal use, all rights reserved.** You can download Platine and use it at home for free. You can't copy or reuse its code or design, modify it, redistribute it, or publish your own version without written permission. Its source code isn't published. The full text is in [LICENSE](LICENSE).
 
 Platine relies on [FFmpeg](https://ffmpeg.org), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [Electron](https://www.electronjs.org), [Inter](https://rsms.me/inter/) and the iPod research of the [libgpod](https://sourceforge.net/projects/gtkpod/) community, each under its own license: see [THIRD_PARTY.md](THIRD_PARTY.md).

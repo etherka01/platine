@@ -56,12 +56,12 @@ Et en chemin :
 
 | Système | Fichier | Il faut |
 | --- | --- | --- |
-| **Windows** | [`Platine-Setup-….exe`](https://github.com/etherka01/platine/releases/latest), sur la page des versions | Windows 10 ou 11, 64 bits, environ 600 Mo libres |
-| **macOS** | [`Platine-…-arm64.dmg`](https://github.com/etherka01/platine/releases/latest), sur la même page | macOS 13 ou plus récent, puce Apple (M1 ou plus récente), environ 400 Mo libres |
+| **Windows** | [`Platine-Setup-Windows.exe`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Windows.exe) | Windows 10 ou 11, 64 bits, environ 600 Mo libres |
+| **macOS** | [`Platine-Setup-Mac.dmg`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Mac.dmg) | macOS 13 ou plus récent, puce Apple (M1 ou plus récente), environ 400 Mo libres |
 
 ### Sur Windows
 
-1. Ouvre la [dernière version](https://github.com/etherka01/platine/releases/latest) et télécharge le fichier `.exe`, sous **Assets**.
+1. Télécharge [`Platine-Setup-Windows.exe`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Windows.exe).
 2. Lance-le, choisis ta langue et clique sur **Installer**. Pas besoin de droits d’administrateur, et rien d’autre à installer.
 3. Platine est sur ton bureau et dans le menu Démarrer.
 
@@ -72,7 +72,7 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 
 ### Sur Mac
 
-1. Ouvre la [dernière version](https://github.com/etherka01/platine/releases/latest) et télécharge le fichier `.dmg`, sous **Assets**.
+1. Télécharge [`Platine-Setup-Mac.dmg`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Mac.dmg).
 2. Ouvre-le et glisse **Platine** sur **Applications**.
 3. Ouvre Platine. La première fois, macOS la bloque : autorise-la comme ci-dessous.
 
@@ -184,6 +184,6 @@ Elle n’est liée ni à Apple, ni à Spotify, ni à YouTube, ni à Google.
 
 ## Licence
 
-**Gratuit pour un usage personnel, tous droits réservés.** Tu peux télécharger Platine et t’en servir chez toi gratuitement. Tu ne peux pas copier ni réutiliser son code ou son design, la modifier, la redistribuer, ni publier ta propre version sans autorisation écrite. Son [code source](https://github.com/etherka01/platine-code) est public pour que chacun puisse le lire, mais il n’est pas libre. Le texte complet est dans [LICENSE](LICENSE).
+**Gratuit pour un usage personnel, tous droits réservés.** Tu peux télécharger Platine et t’en servir chez toi gratuitement. Tu ne peux pas copier ni réutiliser son code ou son design, la modifier, la redistribuer, ni publier ta propre version sans autorisation écrite. Son code source n’est pas publié. Le texte complet est dans [LICENSE](LICENSE).
 
 Platine s’appuie sur [FFmpeg](https://ffmpeg.org), [yt-dlp](https://github.com/yt-dlp/yt-dlp), [Electron](https://www.electronjs.org), [Inter](https://rsms.me/inter/) et les recherches de la communauté [libgpod](https://sourceforge.net/projects/gtkpod/) sur l’iPod, chacun sous sa propre licence : voir [THIRD_PARTY.md](THIRD_PARTY.md).
