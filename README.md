@@ -18,7 +18,7 @@
 
 </div>
 
-Platine takes a playlist, or a folder of your own music, and puts it on the device you want to listen to it on. It finds each track, evens out the volume, keeps an eye on the space left and guides you through the rest. No account, no ads, no tracking.
+Platine takes a playlist, or a folder of your own music, and puts it on the device you want to listen to it on. It finds each track in the best sound available, keeps an eye on the space left and guides you through the rest. No account, no ads, no tracking.
 
 ## What it does
 
@@ -32,7 +32,9 @@ Platine takes a playlist, or a folder of your own music, and puts it on the devi
 And along the way:
 
 - Plays the whole CD or tape before you make it, exactly as it will sound.
-- Same volume for every track, silences trimmed. Full albums keep their own dynamics, unless you decide otherwise.
+- Shows how good every track sounds, and looks for a clearer version when one is muffled.
+- Uses the tracks you already own first, if you show it your music folder.
+- Same volume for every track, silences trimmed: optional, playlist by playlist, and off until you want them.
 - Burns your own files from the originals, FLAC included, and never changes them.
 - Sorts tracks by energy: build-up, wave or wind-down.
 - Keeps every burned CD on a shelf, ready to burn again.
@@ -93,12 +95,12 @@ When a new version is out, an **Update** button appears in Platine. If macOS ref
 
 ## Quick start
 
-1. **Get your playlist as a CSV file.** For Spotify, open [Exportify](https://exportify.app), sign in and click **Export** next to the playlist. Files from [TuneMyMusic](https://www.tunemymusic.com) work too.
+1. **Get your playlist as a CSV file.** On the home screen, click **How do I export my playlist to CSV?** and pick Spotify, Deezer, Apple Music, YouTube Music or another service. Platine takes you to the right place, then opens your playlist as soon as the file lands in your downloads.
    **No playlist?** Skip this step and use your own folder: MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG and more.
 2. **Pick a device** at the top of the home screen: CD, iPod, MP3 or Cassette.
 3. **Drop the CSV file or your music folder** onto the window, or click **Choose a folder**. A folder goes straight onto the CD, under its own name.
 4. **Tick the tracks you want**, click **Select all**, or let Platine fill the disc. Tracks marked *To check* are the ones it isn't sure about: listen and pick the right version.
-5. **Click the main button**, bottom right, and follow along.
+5. **Click the main button**, bottom right, and follow along. **Settings**, just below it, holds the options for the sound and the disc.
 
 ## What you need
 
@@ -175,7 +177,7 @@ Still stuck? [Open an issue](https://github.com/etherka01/platine/issues/new/cho
 
 ## Project status
 
-The software side is covered by automated tests, but **some features still need to be confirmed on real hardware**. Burning has been tested with a simulated drive, and iPod support against genuine library files, not with a physical burner or iPod. The same goes for USB drives, tape decks and printed covers. If you try one, tell us how it went: nothing helps more.
+The software side is covered by automated tests, and **burning has been confirmed with a real USB burner** on Windows. Some features still need to be tried on real hardware: burning on a Mac, USB drives, tape decks and printed covers. iPod support has been checked against genuine library files. If you try one, tell us how it went: nothing helps more.
 
 ## Legal
 

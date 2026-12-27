@@ -18,7 +18,7 @@
 
 </div>
 
-Platine prend une playlist, ou un dossier de tes propres musiques, et la met sur l’appareil où tu veux l’écouter. Elle retrouve chaque titre, met tout au même volume, surveille la place qui reste et te guide pour la suite. Sans compte, sans publicité, sans pistage.
+Platine prend une playlist, ou un dossier de tes propres musiques, et la met sur l’appareil où tu veux l’écouter. Elle retrouve chaque titre dans le meilleur son disponible, surveille la place qui reste et te guide pour la suite. Sans compte, sans publicité, sans pistage.
 
 ## Ce qu’elle fait
 
@@ -32,7 +32,9 @@ Platine prend une playlist, ou un dossier de tes propres musiques, et la met sur
 Et en chemin :
 
 - Tu écoutes le CD ou la cassette en entier avant de les faire, exactement comme ils sonneront.
-- Même volume pour tous les titres, silences coupés. Un album entier garde sa dynamique, sauf si tu en décides autrement.
+- Dit ce que vaut le son de chaque titre, et cherche une version plus claire quand l’une est étouffée.
+- Prend d’abord les titres que tu as déjà, si tu lui montres ton dossier de musique.
+- Même volume pour tous les titres, silences coupés : au choix, playlist par playlist, et éteint tant que tu n’en veux pas.
 - Grave tes propres fichiers à partir des originaux, FLAC compris, sans jamais les modifier.
 - Rangement par énergie : montée, vague ou descente.
 - Chaque CD gravé reste sur une étagère, prêt à être regravé.
@@ -93,12 +95,12 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 
 ## Premiers pas
 
-1. **Récupère ta playlist en fichier CSV.** Pour Spotify, ouvre [Exportify](https://exportify.app), connecte-toi et clique sur **Export** à côté de la playlist. Les fichiers de [TuneMyMusic](https://www.tunemymusic.com) marchent aussi.
+1. **Récupère ta playlist en fichier CSV.** Sur l’accueil, clique sur **Comment exporter ma playlist en CSV ?** et choisis Spotify, Deezer, Apple Music, YouTube Music ou un autre service. Platine t’emmène au bon endroit, puis ouvre ta playlist dès que le fichier arrive dans tes téléchargements.
    **Pas de playlist ?** Passe cette étape et prends ton propre dossier : MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG et d’autres.
 2. **Choisis un appareil** en haut de l’accueil : CD, iPod, MP3 ou Cassette.
 3. **Glisse le fichier CSV ou ton dossier de musiques** dans la fenêtre, ou clique sur **Choisir un dossier**. Un dossier va directement sur le CD, à son nom.
 4. **Coche les titres que tu veux**, clique sur **Tout sélectionner**, ou laisse Platine remplir le disque. Les titres marqués *À vérifier* sont ceux où elle hésite : écoute, et choisis la bonne version.
-5. **Clique sur le bouton principal**, en bas à droite, et laisse-toi guider.
+5. **Clique sur le bouton principal**, en bas à droite, et laisse-toi guider. **Réglages**, juste en dessous, rassemble les options du son et du disque.
 
 ## Ce qu’il te faut
 
@@ -175,7 +177,7 @@ Toujours bloqué ? [Ouvre un ticket](https://github.com/etherka01/platine/issues
 
 ## Où en est le projet
 
-La partie logicielle est couverte par des tests automatiques, mais **certaines fonctions restent à confirmer avec du vrai matériel**. La gravure a été essayée avec un graveur simulé, et l’iPod avec de vrais fichiers de bibliothèque, pas avec un graveur ni un iPod branchés. Même chose pour les clés USB, les platines cassette et les pochettes imprimées. Si tu essaies, raconte-nous : rien n’aide davantage.
+La partie logicielle est couverte par des tests automatiques, et **la gravure est confirmée avec un vrai graveur USB**, sous Windows. Certaines fonctions restent à essayer avec du vrai matériel : la gravure sur Mac, les clés USB, les platines cassette et les pochettes imprimées. L’iPod a été contrôlé avec de vrais fichiers de bibliothèque. Si tu essaies, raconte-nous : rien n’aide davantage.
 
 ## Le droit
 
