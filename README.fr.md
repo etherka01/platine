@@ -32,7 +32,8 @@ Platine prend une playlist, ou un dossier de tes propres musiques, et la met sur
 Et en chemin :
 
 - Tu écoutes le CD ou la cassette en entier avant de les faire, exactement comme ils sonneront.
-- Même volume pour tous les titres, silences coupés. Un album entier garde sa dynamique.
+- Même volume pour tous les titres, silences coupés. Un album entier garde sa dynamique, sauf si tu en décides autrement.
+- Grave tes propres fichiers à partir des originaux, FLAC compris, sans jamais les modifier.
 - Rangement par énergie : montée, vague ou descente.
 - Chaque CD gravé reste sur une étagère, prêt à être regravé.
 - En français et en anglais, clair et sombre.
@@ -93,9 +94,9 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 ## Premiers pas
 
 1. **Récupère ta playlist en fichier CSV.** Pour Spotify, ouvre [Exportify](https://exportify.app), connecte-toi et clique sur **Export** à côté de la playlist. Les fichiers de [TuneMyMusic](https://www.tunemymusic.com) marchent aussi.
-   **Pas de playlist ?** Passe cette étape et prends tes propres fichiers : MP3, FLAC, WAV, M4A, OGG et d’autres.
+   **Pas de playlist ?** Passe cette étape et prends ton propre dossier : MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG et d’autres.
 2. **Choisis un appareil** en haut de l’accueil : CD, iPod, MP3 ou Cassette.
-3. **Glisse le fichier CSV ou ton dossier de musiques** dans la fenêtre.
+3. **Glisse le fichier CSV ou ton dossier de musiques** dans la fenêtre, ou clique sur **Choisir un dossier**. Un dossier va directement sur le CD, à son nom.
 4. **Coche les titres que tu veux**, clique sur **Tout sélectionner**, ou laisse Platine remplir le disque. Les titres marqués *À vérifier* sont ceux où elle hésite : écoute, et choisis la bonne version.
 5. **Clique sur le bouton principal**, en bas à droite, et laisse-toi guider.
 

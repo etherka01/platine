@@ -32,7 +32,8 @@ Platine takes a playlist, or a folder of your own music, and puts it on the devi
 And along the way:
 
 - Plays the whole CD or tape before you make it, exactly as it will sound.
-- Same volume for every track, silences trimmed. Full albums keep their own dynamics.
+- Same volume for every track, silences trimmed. Full albums keep their own dynamics, unless you decide otherwise.
+- Burns your own files from the originals, FLAC included, and never changes them.
 - Sorts tracks by energy: build-up, wave or wind-down.
 - Keeps every burned CD on a shelf, ready to burn again.
 - In English and French, light and dark.
@@ -93,9 +94,9 @@ When a new version is out, an **Update** button appears in Platine. If macOS ref
 ## Quick start
 
 1. **Get your playlist as a CSV file.** For Spotify, open [Exportify](https://exportify.app), sign in and click **Export** next to the playlist. Files from [TuneMyMusic](https://www.tunemymusic.com) work too.
-   **No playlist?** Skip this step and use your own files: MP3, FLAC, WAV, M4A, OGG and others.
+   **No playlist?** Skip this step and use your own folder: MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG and more.
 2. **Pick a device** at the top of the home screen: CD, iPod, MP3 or Cassette.
-3. **Drop the CSV file or your music folder** onto the window.
+3. **Drop the CSV file or your music folder** onto the window, or click **Choose a folder**. A folder goes straight onto the CD, under its own name.
 4. **Tick the tracks you want**, click **Select all**, or let Platine fill the disc. Tracks marked *To check* are the ones it isn't sure about: listen and pick the right version.
 5. **Click the main button**, bottom right, and follow along.
 
