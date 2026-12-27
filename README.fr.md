@@ -18,24 +18,26 @@
 
 </div>
 
-Platine prend une playlist, ou un dossier de tes propres musiques, et la met sur l’appareil où tu veux l’écouter. Elle retrouve chaque titre dans le meilleur son disponible, surveille la place qui reste et te guide pour la suite. Sans compte, sans publicité, sans pistage.
+Platine prend une playlist, ou un dossier de tes propres musiques, et la met sur l’appareil où tu veux l’écouter. Pas de playlist sous la main ? Compose-la dedans : cherche un titre ou un album, et coche. Platine retrouve chaque titre dans le meilleur son disponible, surveille la place qui reste et te guide pour la suite. Sans compte, sans publicité, sans pistage.
 
 ## Ce qu’elle fait
 
 | | |
 | --- | --- |
-| **CD** | De vrais CD audio, lisibles par n’importe quelle platine. Les titres se répartissent sur autant de disques qu’il faut, avec une pochette à imprimer : devant, dos et tranches. |
-| **iPod** | Met les titres, les pochettes et la playlist sur les iPod à molette, sans passer par iTunes. Ce qui était déjà sur l’iPod y reste. |
+| **CD** | De vrais CD audio, lisibles par n’importe quelle platine. Les titres se répartissent sur autant de disques qu’il faut, avec une pochette à imprimer : devant, dos et tranches. Au choix, les titres s’enchaînent sans blanc, leurs noms s’affichent sur l’autoradio, et le disque est relu pour vérifier qu’il est bon. |
+| **iPod** | Met les titres, les pochettes et la playlist sur les iPod à molette, sans passer par iTunes. Ce qui était déjà sur l’iPod y reste. Et dans l’autre sens, reprend la musique et les playlists d’un vieil iPod pour les ranger sur ton ordinateur. |
 | **MP3** | Des fichiers en 320 kbit/s, avec étiquettes et pochette, dans un dossier, sur une clé USB, une carte mémoire ou un disque externe. |
 | **Cassette** | Répartit la playlist sur deux faces, t’aide à régler le niveau, lance le compte à rebours et imprime la jaquette. |
+| **Vinyles et cassettes** | Les numérise : tu choisis l’album, tu enregistres chaque face, et Platine coupe et nomme les titres. Tu obtiens des FLAC, prêts pour un CD ou un iPod. |
 
 Et en chemin :
 
 - Tu écoutes le CD ou la cassette en entier avant de les faire, exactement comme ils sonneront.
-- Dit ce que vaut le son de chaque titre, et cherche une version plus claire quand l’une est étouffée.
+- Dit ce que vaut le son de chaque titre, sa dynamique comprise, et cherche une version plus claire quand l’une est étouffée.
 - Prend d’abord les titres que tu as déjà, si tu lui montres ton dossier de musique.
 - Même volume pour tous les titres, silences coupés : au choix, playlist par playlist, et éteint tant que tu n’en veux pas.
 - Grave tes propres fichiers à partir des originaux, FLAC compris, sans jamais les modifier.
+- Dix polices pour le titre de tes pochettes. Ou dessine-les toi-même : exporte le gabarit, remplis-le dans Canva, Figma ou Photoshop, et Platine te montre ta création sur le boîtier avant de l’imprimer.
 - Rangement par énergie : montée, vague ou descente.
 - Chaque CD gravé reste sur une étagère, prêt à être regravé.
 - En français et en anglais, clair et sombre.
@@ -43,15 +45,23 @@ Et en chemin :
 <table>
   <tr>
     <td><img src="docs/images/playlist-fr.png" alt="Une playlist et son CD"></td>
-    <td><img src="docs/images/burn-fr.png" alt="Un CD en train d’être gravé"></td>
+    <td><img src="docs/images/search-fr.png" alt="Chercher des titres et des albums, et les ajouter au CD"></td>
   </tr>
   <tr>
+    <td><img src="docs/images/burn-fr.png" alt="Un CD en train d’être gravé"></td>
     <td><img src="docs/images/cover-fr.png" alt="La création de la pochette"></td>
-    <td><img src="docs/images/jcard-fr.png" alt="La jaquette de cassette, dépliée"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/type-fr.png" alt="Une police pour le titre"></td>
+    <td><img src="docs/images/design-fr.png" alt="Une pochette dessinée ailleurs, sur son boîtier"></td>
   </tr>
   <tr>
     <td><img src="docs/images/ipod-fr.png" alt="Remplir un iPod"></td>
     <td><img src="docs/images/cassette-fr.png" alt="Enregistrer une cassette"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/jcard-fr.png" alt="La jaquette de cassette, dépliée"></td>
+    <td><img src="docs/images/digitize-fr.png" alt="Numériser la face d’un vinyle"></td>
   </tr>
 </table>
 
@@ -89,18 +99,19 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 >
 > C’est à faire une seule fois. Apple l’explique [sur cette page](https://support.apple.com/fr-fr/102445).
 
-macOS peut aussi te demander l’accès à un dossier ou à une clé USB, la première fois que tu t’en sers.
+macOS peut aussi te demander l’accès à un dossier ou à une clé USB, la première fois que tu t’en sers. Le micro, lui, ne sert qu’à numériser un vinyle ou une cassette : Platine n’écoute que pendant cet écran.
 
 Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Platine. Si macOS refuse le remplacement, glisse la nouvelle version par-dessus l’ancienne. Pour désinstaller, mets Platine à la corbeille. Dans les deux cas, tes playlists et tes MP3 sont gardés.
 
 ## Premiers pas
 
-1. **Récupère ta playlist en fichier CSV.** Sur l’accueil, clique sur **Comment exporter ma playlist en CSV ?** et choisis Spotify, Deezer, Apple Music, YouTube Music ou un autre service. Platine t’emmène au bon endroit, puis ouvre ta playlist dès que le fichier arrive dans tes téléchargements.
-   **Pas de playlist ?** Passe cette étape et prends ton propre dossier : MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG et d’autres.
-2. **Choisis un appareil** en haut de l’accueil : CD, iPod, MP3 ou Cassette.
-3. **Glisse le fichier CSV ou ton dossier de musiques** dans la fenêtre, ou clique sur **Choisir un dossier**. Un dossier va directement sur le CD, à son nom.
-4. **Coche les titres que tu veux**, clique sur **Tout sélectionner**, ou laisse Platine remplir le disque. Les titres marqués *À vérifier* sont ceux où elle hésite : écoute, et choisis la bonne version.
-5. **Clique sur le bouton principal**, en bas à droite, et laisse-toi guider. **Réglages**, juste en dessous, rassemble les options du son et du disque.
+1. **Choisis un appareil** en haut de l’accueil : CD, iPod, MP3 ou Cassette.
+2. **Apporte ta musique**, comme tu préfères :
+   - **Compose ta playlist** : clique sur **Créer une playlist**, cherche un titre, un album ou un artiste, et coche. Rien d’autre à préparer.
+   - **Prends-la dans ton service de musique** : clique sur **Comment exporter ma playlist en CSV ?** et choisis Spotify, Deezer, Apple Music, YouTube Music ou un autre. Platine t’emmène au bon endroit, puis ouvre ta playlist dès que le fichier arrive dans tes téléchargements.
+   - **Pars de tes propres fichiers** : glisse ton dossier dans la fenêtre. MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG et d’autres. Un dossier va directement sur le CD, à son nom.
+3. **Coche les titres que tu veux**, clique sur **Tout sélectionner**, ou laisse Platine remplir le disque. Les titres marqués *À vérifier* sont ceux où elle hésite : écoute, et choisis la bonne version.
+4. **Clique sur le bouton principal**, en bas à droite, et laisse-toi guider. **Réglages**, juste en dessous, rassemble les options du son et du disque.
 
 ## Ce qu’il te faut
 
@@ -110,6 +121,7 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 | Un iPod | Son câble USB. Sous Windows, garde iTunes fermé pendant la copie. Les modèles sont plus bas. |
 | Des MP3 | Rien. Une clé USB ou une carte mémoire, si tu veux. |
 | Une cassette | Une platine avec une touche **REC**, un câble **mini-jack vers 2 RCA**, et une cassette vierge C60 ou C90. |
+| Un vinyle ou une cassette numérisés | Une platine USB, ou une platine reliée à l’entrée audio de l’ordinateur. Une platine vinyle sans préampli a besoin d’un boîtier phono. Et environ 5 Go libres le temps de l’enregistrement. |
 | Une pochette | Une imprimante réglée à **100 %**, sans ajuster à la page. |
 
 <details>
@@ -132,6 +144,8 @@ Avant sa première modification, Platine garde une copie de la bibliothèque de 
 | | Windows | Mac |
 | --- | --- | --- |
 | MP3, pochettes et jaquettes | `Musique\Platine`, ou le dossier de ton choix | `Musique/Platine`, ou le dossier de ton choix |
+| Vinyles et cassettes numérisés | `Musique\Numérisés` | `Musique/Numérisés` |
+| Musique reprise d’un iPod | `Musique`, dans un dossier à son nom | `Musique`, dans un dossier à son nom |
 | Playlists et réglages | `%APPDATA%\Platine` | `~/Library/Application Support/Platine` |
 | L’application | `%LOCALAPPDATA%\Programs\Platine` | `Applications` |
 
@@ -177,7 +191,7 @@ Toujours bloqué ? [Ouvre un ticket](https://github.com/etherka01/platine/issues
 
 ## Où en est le projet
 
-La partie logicielle est couverte par des tests automatiques, et **la gravure est confirmée avec un vrai graveur USB**, sous Windows. Certaines fonctions restent à essayer avec du vrai matériel : la gravure sur Mac, les clés USB, les platines cassette et les pochettes imprimées. L’iPod a été contrôlé avec de vrais fichiers de bibliothèque. Si tu essaies, raconte-nous : rien n’aide davantage.
+La partie logicielle est couverte par des tests automatiques, et **la gravure est confirmée avec un vrai graveur USB**, sous Windows. Certaines fonctions restent à essayer avec du vrai matériel : les titres enchaînés, leurs noms sur le CD et la vérification du disque, la numérisation, la reprise d’un vieil iPod, la gravure sur Mac, les clés USB, les platines cassette et les pochettes imprimées. L’iPod a été contrôlé avec de vrais fichiers de bibliothèque. Si tu essaies, raconte-nous : rien n’aide davantage.
 
 ## Le droit
 

@@ -9,7 +9,9 @@ Platine itself is covered by [its own license](LICENSE). It relies on the work b
 | [LAME](https://lame.sourceforge.io) | Writing MP3s, inside FFmpeg | LGPL 2.0 or later | Mac: [lame-3.100.tar.gz](https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz), unmodified |
 | [SoX Resampler](https://sourceforge.net/projects/soxr/) | Changing the sample rate, inside FFmpeg | LGPL 2.1 or later | Mac: [soxr-0.1.3-Source.tar.xz](https://downloads.sourceforge.net/project/soxr/soxr-0.1.3-Source.tar.xz), unmodified |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Fetching audio | Unlicense; its standalone program bundles GPLv3+ components | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) |
+| [PDF.js](https://mozilla.github.io/pdf.js/) | Reading the cover you designed in another app | Apache License 2.0; its image decoders are OpenJPEG and PDFium's JBIG2, under BSD licenses | [mozilla/pdf.js](https://github.com/mozilla/pdf.js) |
 | [Inter](https://rsms.me/inter/) | The typeface | SIL Open Font License 1.1 | [rsms/inter](https://github.com/rsms/inter) |
+| Jost, Archivo, Anton, Michroma, Gloock, EB Garamond, Caprasimo, Courier Prime, Pirata One | The title on a cover | SIL Open Font License 1.1 | [Fontsource](https://fontsource.org), unmodified |
 
 FFmpeg and yt-dlp are separate programs that Platine runs. Their source code is available at the links above. On Mac, FFmpeg's libraries are separate files inside the application (`Contents/Resources/engine/ffmpeg`), next to the licenses of FFmpeg, LAME and SoX Resampler, and can be replaced.
 

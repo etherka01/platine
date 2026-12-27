@@ -18,24 +18,26 @@
 
 </div>
 
-Platine takes a playlist, or a folder of your own music, and puts it on the device you want to listen to it on. It finds each track in the best sound available, keeps an eye on the space left and guides you through the rest. No account, no ads, no tracking.
+Platine takes a playlist, or a folder of your own music, and puts it on the device you want to listen to it on. No playlist at hand? Build one inside: search for a song or an album, and tick. Platine finds each track in the best sound available, keeps an eye on the space left and guides you through the rest. No account, no ads, no tracking.
 
 ## What it does
 
 | | |
 | --- | --- |
-| **CD** | Real audio CDs that play in any CD player. Tracks are spread over as many discs as needed, with a printable cover, back and spines. |
-| **iPod** | Writes songs, artwork and the playlist to click-wheel iPods, without going through iTunes. What was already on the iPod stays there. |
+| **CD** | Real audio CDs that play in any CD player. Tracks are spread over as many discs as needed, with a printable cover, back and spines. Optionally, tracks play without gaps, their names show up on your car stereo, and the disc is read back to check it's good. |
+| **iPod** | Writes songs, artwork and the playlist to click-wheel iPods, without going through iTunes. What was already on the iPod stays there. It also works the other way: get the music and playlists off an old iPod, neatly filed on your computer. |
 | **MP3** | Tagged 320 kbps files with artwork, in a folder, on a USB drive, a memory card or an external disk. |
 | **Cassette** | Splits the playlist over two sides, helps you set the level, counts you in, and prints the J-card. |
+| **Records and tapes** | Digitizes them: pick the album, record each side, and Platine splits and names the tracks. You get FLAC files, ready for a CD or an iPod. |
 
 And along the way:
 
 - Plays the whole CD or tape before you make it, exactly as it will sound.
-- Shows how good every track sounds, and looks for a clearer version when one is muffled.
+- Shows how good every track sounds, dynamics included, and looks for a clearer version when one is muffled.
 - Uses the tracks you already own first, if you show it your music folder.
 - Same volume for every track, silences trimmed: optional, playlist by playlist, and off until you want them.
 - Burns your own files from the originals, FLAC included, and never changes them.
+- Offers ten typefaces for your cover titles. Or design covers yourself: export the template, fill it in Canva, Figma or Photoshop, and Platine shows your design on the case before printing it.
 - Sorts tracks by energy: build-up, wave or wind-down.
 - Keeps every burned CD on a shelf, ready to burn again.
 - In English and French, light and dark.
@@ -43,15 +45,23 @@ And along the way:
 <table>
   <tr>
     <td><img src="docs/images/playlist-en.png" alt="A playlist and its CD"></td>
-    <td><img src="docs/images/burn-en.png" alt="A CD being burned"></td>
+    <td><img src="docs/images/search-en.png" alt="Searching for songs and albums, and adding them to the CD"></td>
   </tr>
   <tr>
+    <td><img src="docs/images/burn-en.png" alt="A CD being burned"></td>
     <td><img src="docs/images/cover-en.png" alt="Designing the cover"></td>
-    <td><img src="docs/images/jcard-en.png" alt="The cassette J-card, unfolded"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/type-en.png" alt="A typeface for the title"></td>
+    <td><img src="docs/images/design-en.png" alt="A cover designed in another app, on its case"></td>
   </tr>
   <tr>
     <td><img src="docs/images/ipod-en.png" alt="Filling an iPod"></td>
     <td><img src="docs/images/cassette-en.png" alt="Recording a cassette"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/jcard-en.png" alt="The cassette J-card, unfolded"></td>
+    <td><img src="docs/images/digitize-en.png" alt="Digitizing one side of a record"></td>
   </tr>
 </table>
 
@@ -89,18 +99,19 @@ When a new version is out, an **Update** button appears in Platine: it downloads
 >
 > You only have to do it once. Apple explains it [on this page](https://support.apple.com/en-us/102445).
 
-macOS may also ask for access to a folder or a USB drive the first time you use one.
+macOS may also ask for access to a folder or a USB drive the first time you use one. The microphone is only used to digitize a record or a tape: Platine never listens outside that screen.
 
 When a new version is out, an **Update** button appears in Platine. If macOS refuses the replacement, drag the newer version over the old one. To uninstall, move Platine to the Trash. Your playlists and MP3s are kept in both cases.
 
 ## Quick start
 
-1. **Get your playlist as a CSV file.** On the home screen, click **How do I export my playlist to CSV?** and pick Spotify, Deezer, Apple Music, YouTube Music or another service. Platine takes you to the right place, then opens your playlist as soon as the file lands in your downloads.
-   **No playlist?** Skip this step and use your own folder: MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG and more.
-2. **Pick a device** at the top of the home screen: CD, iPod, MP3 or Cassette.
-3. **Drop the CSV file or your music folder** onto the window, or click **Choose a folder**. A folder goes straight onto the CD, under its own name.
-4. **Tick the tracks you want**, click **Select all**, or let Platine fill the disc. Tracks marked *To check* are the ones it isn't sure about: listen and pick the right version.
-5. **Click the main button**, bottom right, and follow along. **Settings**, just below it, holds the options for the sound and the disc.
+1. **Pick a device** at the top of the home screen: CD, iPod, MP3 or Cassette.
+2. **Bring your music**, whichever way you like:
+   - **Build your playlist**: click **Create a playlist**, search for a song, an album or an artist, and tick. Nothing else to prepare.
+   - **Take it from your music service**: click **How do I export my playlist to CSV?** and pick Spotify, Deezer, Apple Music, YouTube Music or another. Platine takes you to the right place, then opens your playlist as soon as the file lands in your downloads.
+   - **Start from your own files**: drop your folder onto the window. MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG and more. A folder goes straight onto the CD, under its own name.
+3. **Tick the tracks you want**, click **Select all**, or let Platine fill the disc. Tracks marked *To check* are the ones it isn't sure about: listen and pick the right version.
+4. **Click the main button**, bottom right, and follow along. **Settings**, just below it, holds the options for the sound and the disc.
 
 ## What you need
 
@@ -110,6 +121,7 @@ When a new version is out, an **Update** button appears in Platine. If macOS ref
 | An iPod | Its USB cable. On Windows, keep iTunes closed while copying. See the models below. |
 | MP3s | Nothing. Optionally a USB drive or a memory card. |
 | A cassette | A tape deck with a **REC** button, a **3.5 mm to 2 RCA** cable, and a blank C60 or C90 tape. |
+| A digitized record or tape | A USB turntable, or a turntable or tape deck connected to your computer's audio input. A turntable without a preamp needs a phono box. And about 5 GB free while recording. |
 | A cover | A printer set to **100%**, without fitting to the page. |
 
 <details>
@@ -132,6 +144,8 @@ Before its first change, Platine saves the iPod's library, and can put everythin
 | | Windows | Mac |
 | --- | --- | --- |
 | MP3s, covers and J-cards | `Music\Platine`, or the folder you choose | `Music/Platine`, or the folder you choose |
+| Digitized records and tapes | `Music\Digitized` | `Music/Digitized` |
+| Music from an iPod | `Music`, in a folder with its name | `Music`, in a folder with its name |
 | Playlists and settings | `%APPDATA%\Platine` | `~/Library/Application Support/Platine` |
 | The application | `%LOCALAPPDATA%\Programs\Platine` | `Applications` |
 
@@ -177,7 +191,7 @@ Still stuck? [Open an issue](https://github.com/etherka01/platine/issues/new/cho
 
 ## Project status
 
-The software side is covered by automated tests, and **burning has been confirmed with a real USB burner** on Windows. Some features still need to be tried on real hardware: burning on a Mac, USB drives, tape decks and printed covers. iPod support has been checked against genuine library files. If you try one, tell us how it went: nothing helps more.
+The software side is covered by automated tests, and **burning has been confirmed with a real USB burner** on Windows. Some features still need to be tried on real hardware: tracks without gaps, their names on the CD and the disc check, digitizing, getting music off an old iPod, burning on a Mac, USB drives, tape decks and printed covers. iPod support has been checked against genuine library files. If you try one, tell us how it went: nothing helps more.
 
 ## Legal
 
