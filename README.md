@@ -107,7 +107,7 @@ When a new version is out, an **Update** button appears in Platine. If macOS ref
 
 1. **Pick a device** at the top of the home screen: CD, iPod, MP3 or Cassette.
 2. **Bring your music**, whichever way you like:
-   - **Build your playlist**: click **Create a playlist**, search for a song, an album or an artist, and tick. Nothing else to prepare.
+   - **Build your playlist**: click **Create a playlist**, search for a song, an album or an artist, and tick. Edits and unreleased tracks that catalogs don't know come from YouTube and SoundCloud.
    - **Take it from your music service**: click **How do I export my playlist to CSV?** and pick Spotify, Deezer, Apple Music, YouTube Music or another. Platine takes you to the right place, then opens your playlist as soon as the file lands in your downloads.
    - **Start from your own files**: drop your folder onto the window. MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG and more. A folder goes straight onto the CD, under its own name.
 3. **Tick the tracks you want**, click **Select all**, or let Platine fill the disc. Tracks marked *To check* are the ones it isn't sure about: listen and pick the right version.

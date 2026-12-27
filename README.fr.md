@@ -107,7 +107,7 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 
 1. **Choisis un appareil** en haut de l’accueil : CD, iPod, MP3 ou Cassette.
 2. **Apporte ta musique**, comme tu préfères :
-   - **Compose ta playlist** : clique sur **Créer une playlist**, cherche un titre, un album ou un artiste, et coche. Rien d’autre à préparer.
+   - **Compose ta playlist** : clique sur **Créer une playlist**, cherche un titre, un album ou un artiste, et coche. Les edits et les inédits que les catalogues ne connaissent pas viennent de YouTube et de SoundCloud.
    - **Prends-la dans ton service de musique** : clique sur **Comment exporter ma playlist en CSV ?** et choisis Spotify, Deezer, Apple Music, YouTube Music ou un autre. Platine t’emmène au bon endroit, puis ouvre ta playlist dès que le fichier arrive dans tes téléchargements.
    - **Pars de tes propres fichiers** : glisse ton dossier dans la fenêtre. MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG et d’autres. Un dossier va directement sur le CD, à son nom.
 3. **Coche les titres que tu veux**, clique sur **Tout sélectionner**, ou laisse Platine remplir le disque. Les titres marqués *À vérifier* sont ceux où elle hésite : écoute, et choisis la bonne version.
