@@ -37,7 +37,7 @@ Et en chemin :
 - Prend d’abord les titres que tu as déjà, si tu lui montres ton dossier de musique.
 - Même volume pour tous les titres, silences coupés : au choix, playlist par playlist, et éteint tant que tu n’en veux pas.
 - Grave tes propres fichiers à partir des originaux, FLAC compris, sans jamais les modifier.
-- Dix polices pour le titre de tes pochettes. Ou dessine-les toi-même : exporte le gabarit, remplis-le dans Canva, Figma ou Photoshop, et Platine te montre ta création sur le boîtier avant de l’imprimer.
+- Dix polices pour le titre de tes pochettes. Ou dessine-les toi-même : exporte le gabarit, glisse tes images dessus dans Canva ou Figma, et Platine te montre ta création sur le boîtier avant de l’imprimer.
 - Rangement par énergie : montée, vague ou descente.
 - Chaque CD gravé reste sur une étagère : tu peux le regraver, ou refaire sa pochette quand tu veux. Elle dit aussi si c’est un CD-R ou un CD-RW réutilisable.
 - En français et en anglais, clair et sombre.
@@ -72,6 +72,8 @@ Et en chemin :
 | **Windows** | [`Platine-Setup-Windows.exe`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Windows.exe) | Windows 10 ou 11, 64 bits, environ 600 Mo libres |
 | **macOS** | [`Platine-Setup-Mac.dmg`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Mac.dmg) | macOS 13 ou plus récent, puce Apple (M1 ou plus récente), environ 400 Mo libres |
 
+**Cette page est le seul endroit officiel où télécharger Platine.** Si tu la trouves ailleurs, ou si quelqu’un t’envoie le fichier, ne l’ouvre pas. [Comment Platine te protège](SECURITY.md#en-français)
+
 ### Sur Windows
 
 1. Télécharge [`Platine-Setup-Windows.exe`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Windows.exe).
@@ -79,7 +81,7 @@ Et en chemin :
 3. Platine est sur ton bureau et dans le menu Démarrer.
 
 > [!NOTE]
-> L’installeur n’est pas encore signé : Windows peut afficher « Windows a protégé votre ordinateur ». Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. Chaque version indique l’empreinte SHA-256 du fichier, si tu veux la vérifier avant.
+> L’installeur n’est pas encore signé : Windows peut afficher « Windows a protégé votre ordinateur ». Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. Si tu veux vérifier le fichier avant, [voici comment](SECURITY.md#en-français).
 
 Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Platine : elle se télécharge, s’installe et se rouvre toute seule. Pour désinstaller, passe par **Paramètres › Applications**. Dans les deux cas, tes playlists et tes MP3 sont gardés.
 
@@ -118,7 +120,7 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 | Pour faire… | Il te faut |
 | --- | --- |
 | Un CD | Un **graveur CD/DVD** USB (un simple lecteur ne grave pas) et des **CD-R** vierges de 80 minutes. Un CD-RW marche aussi et se réutilise, mais beaucoup de platines ne le lisent pas. Les DVD ne conviennent pas. |
-| Un iPod | Son câble USB. Sous Windows, garde iTunes fermé pendant la copie. Les modèles sont plus bas. |
+| Un iPod | Son câble USB. Sous Windows, garde iTunes et Appareils Apple fermés. Les modèles sont plus bas. |
 | Des MP3 | Rien. Une clé USB ou une carte mémoire, si tu veux. |
 | Une cassette | Une platine avec une touche **REC**, un câble **mini-jack vers 2 RCA**, et une cassette vierge C60 ou C90. |
 | Un vinyle ou une cassette numérisés | Une platine USB, ou un petit boîtier USB qui reçoit ses deux prises, rouge et blanche, avec une entrée PHONO si ta platine vinyle n’a pas de préampli. Platine te montre comment brancher. Et environ 5 Go libres le temps de l’enregistrement. |
@@ -133,9 +135,11 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 | iPod mini et iPod photo | iPod shuffle |
 | iPod nano, de la 1re à la 4e génération | iPod touch et iPhone |
 
-Sous Windows, l’iPod doit être formaté pour Windows (FAT32). Un Mac lit les deux formats, mais l’iPod doit apparaître comme un disque : choisis-le dans le Finder et active la gestion manuelle de la musique.
+Sous Windows, l’iPod doit être formaté pour Windows (FAT32), et il n’y a aucun réglage à changer. Un Mac lit les deux formats, mais l’iPod doit apparaître comme un disque : choisis-le dans le Finder et active la gestion manuelle de la musique.
 
 Avant sa première modification, Platine garde une copie de la bibliothèque de l’iPod, et sait tout remettre comme avant.
+
+Les iPod qui tournent sous [Rockbox](https://www.rockbox.org) marchent aussi : Platine y copie les titres dans des dossiers ordinaires, et ajoute la playlist au menu **Playlists** de Rockbox.
 
 </details>
 
@@ -170,6 +174,18 @@ Branche-le directement sur l’ordinateur plutôt que sur un multiprise USB, et 
 </details>
 
 <details>
+<summary><b>Mon iPod n’est pas reconnu</b></summary>
+
+iTunes n’est pas nécessaire, et mieux vaut le fermer. Dans Platine, clique sur **Branche ton iPod** : si l’ordinateur voit l’iPod sans réussir à l’ouvrir, Platine te dit pourquoi. Les raisons habituelles :
+
+- **Le câble ne fait que charger.** Essaies-en un autre, branché directement sur l’ordinateur.
+- **iTunes ou Appareils Apple est ouvert.** Ils s’occupent de l’iPod, puis l’éjectent. Ferme-les, débranche l’iPod, puis rebranche-le.
+- **L’iPod a été préparé sur un Mac.** Windows ne sait pas lire son disque. Utilise-le avec un Mac, ou restaure-le dans iTunes, ce qui le vide. Si Windows te propose de le formater, refuse.
+- **Ton Mac n’a pas donné l’accès à Platine.** Accepte quand macOS parle des fichiers d’un volume amovible. Si tu as refusé, change-le dans **Réglages Système › Confidentialité et sécurité › Fichiers et dossiers**.
+- **Il tourne sous Rockbox, et iTunes est installé.** Sur l’iPod, ouvre **Settings › General Settings › System**, mets **USB HID** sur **No** (dans les versions récentes, entre d’abord dans **USB**), puis rebranche-le.
+</details>
+
+<details>
 <summary><b>Un titre n’est pas la bonne version, ou reste introuvable</b></summary>
 
 Clique sur son état dans la liste. Tu peux comparer les versions, chercher avec d’autres mots, coller un lien, ou prendre un fichier de ton ordinateur. Déposer un fichier audio sur un titre le remplace aussi.
@@ -191,7 +207,7 @@ Toujours bloqué ? [Ouvre un ticket](https://github.com/etherka01/platine/issues
 
 ## Où en est le projet
 
-La partie logicielle est couverte par des tests automatiques, et **la gravure est confirmée avec un vrai graveur USB**, sous Windows. Certaines fonctions restent à essayer avec du vrai matériel : les titres enchaînés, leurs noms sur le CD et la vérification du disque, la numérisation, la reprise d’un vieil iPod, la gravure sur Mac, les clés USB, les platines cassette et les pochettes imprimées. L’iPod a été contrôlé avec de vrais fichiers de bibliothèque. Si tu essaies, raconte-nous : rien n’aide davantage.
+La partie logicielle est couverte par des tests automatiques, et **la gravure est confirmée avec un vrai graveur USB**, sous Windows, tout comme le remplissage d’un vrai iPod classic sous Rockbox. Certaines fonctions restent à essayer avec du vrai matériel : les titres enchaînés, leurs noms sur le CD et la vérification du disque, la numérisation, la reprise d’un vieil iPod, la gravure sur Mac, les clés USB, les platines cassette et les pochettes imprimées. Les iPod qui ont gardé le logiciel d’Apple ont été contrôlés, modèle par modèle, avec de vrais fichiers de bibliothèque, mais pas encore sur un vrai appareil. Si tu essaies, raconte-nous : rien n’aide davantage.
 
 ## Le droit
 

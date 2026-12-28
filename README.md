@@ -37,7 +37,7 @@ And along the way:
 - Uses the tracks you already own first, if you show it your music folder.
 - Same volume for every track, silences trimmed: optional, playlist by playlist, and off until you want them.
 - Burns your own files from the originals, FLAC included, and never changes them.
-- Offers ten typefaces for your cover titles. Or design covers yourself: export the template, fill it in Canva, Figma or Photoshop, and Platine shows your design on the case before printing it.
+- Offers ten typefaces for your cover titles. Or design covers yourself: export the template, drag your images onto it in Canva or Figma, and Platine shows your design on the case before printing it.
 - Sorts tracks by energy: build-up, wave or wind-down.
 - Keeps every burned CD on a shelf: burn it again, or redo its cover whenever you like. It also tells you whether it's a CD-R or a reusable CD-RW.
 - In English and French, light and dark.
@@ -72,6 +72,8 @@ And along the way:
 | **Windows** | [`Platine-Setup-Windows.exe`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Windows.exe) | Windows 10 or 11, 64-bit, about 600 MB free |
 | **macOS** | [`Platine-Setup-Mac.dmg`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Mac.dmg) | macOS 13 or later, Apple silicon (M1 or newer), about 400 MB free |
 
+**This page is the only official place to download Platine.** If you find it elsewhere, or if someone sends you the file, don't open it. [How Platine keeps you safe](SECURITY.md)
+
 ### On Windows
 
 1. Download [`Platine-Setup-Windows.exe`](https://github.com/etherka01/platine/releases/latest/download/Platine-Setup-Windows.exe).
@@ -79,7 +81,7 @@ And along the way:
 3. Platine is on your desktop and in the Start menu.
 
 > [!NOTE]
-> The installer isn't signed yet, so Windows may show “Windows protected your PC”. Click **More info**, then **Run anyway**. Each release lists the file's SHA-256 fingerprint if you want to check it first.
+> The installer isn't signed yet, so Windows may show “Windows protected your PC”. Click **More info**, then **Run anyway**. If you'd like to check the file first, [here's how](SECURITY.md#check-your-download).
 
 When a new version is out, an **Update** button appears in Platine: it downloads, installs and reopens by itself. To uninstall, use **Settings › Apps**. Your playlists and MP3s are kept in both cases.
 
@@ -118,7 +120,7 @@ When a new version is out, an **Update** button appears in Platine. If macOS ref
 | To make… | You need |
 | --- | --- |
 | A CD | A USB **CD/DVD burner** (a plain reader can't burn) and blank 80-minute **CD-R** discs. A CD-RW works too and can be reused, but many players can't read it. DVDs won't do. |
-| An iPod | Its USB cable. On Windows, keep iTunes closed while copying. See the models below. |
+| An iPod | Its USB cable. On Windows, keep iTunes and Apple Devices closed. See the models below. |
 | MP3s | Nothing. Optionally a USB drive or a memory card. |
 | A cassette | A tape deck with a **REC** button, a **3.5 mm to 2 RCA** cable, and a blank C60 or C90 tape. |
 | A digitized record or tape | A USB turntable, or a small USB box that takes its two plugs, red and white, with a PHONO input if your turntable has no preamp. Platine shows you how to connect it. And about 5 GB free while recording. |
@@ -133,9 +135,11 @@ When a new version is out, an **Update** button appears in Platine. If macOS ref
 | iPod mini and iPod photo | iPod shuffle |
 | iPod nano, 1st to 4th generation | iPod touch and iPhone |
 
-On Windows the iPod must be formatted for Windows (FAT32). A Mac reads both formats, but the iPod has to show up as a disk: select it in the Finder and turn on **Manually manage music, movies, and TV shows**.
+On Windows the iPod must be formatted for Windows (FAT32), and there's no setting to change. A Mac reads both formats, but the iPod has to show up as a disk: select it in the Finder and turn on **Manually manage music, movies, and TV shows**.
 
 Before its first change, Platine saves the iPod's library, and can put everything back as it was.
+
+iPods that run [Rockbox](https://www.rockbox.org) work too: Platine copies the songs into ordinary folders, and adds the playlist to Rockbox's **Playlists** menu.
 
 </details>
 
@@ -170,6 +174,18 @@ Plug it directly into the computer rather than into a hub, and check that the mo
 </details>
 
 <details>
+<summary><b>My iPod isn't recognized</b></summary>
+
+You don't need iTunes, and it's best to close it. In Platine, click **Plug in your iPod**: if your computer sees the iPod but can't open it, Platine tells you why. The usual reasons:
+
+- **The cable only charges.** Try another one, plugged straight into the computer.
+- **iTunes or Apple Devices is open.** They take over the iPod, then eject it. Close them, unplug the iPod, and plug it back in.
+- **The iPod was set up on a Mac.** Windows can't read its disk. Use it with a Mac, or restore it in iTunes, which erases it. If Windows offers to format it, say no.
+- **Your Mac hasn't given Platine access.** Say yes when macOS asks about files on a removable volume. If you said no, change it in **System Settings › Privacy & Security › Files & Folders**.
+- **It runs Rockbox, and iTunes is installed.** On the iPod, open **Settings › General Settings › System**, set **USB HID** to **No** (in recent versions, open **USB** first), then plug it back in.
+</details>
+
+<details>
 <summary><b>A track is the wrong version, or can't be found</b></summary>
 
 Click its status in the list. You can compare versions, search with other words, paste a link, or use a file from your computer. Dropping an audio file onto a track also replaces it.
@@ -191,7 +207,7 @@ Still stuck? [Open an issue](https://github.com/etherka01/platine/issues/new/cho
 
 ## Project status
 
-The software side is covered by automated tests, and **burning has been confirmed with a real USB burner** on Windows. Some features still need to be tried on real hardware: tracks without gaps, their names on the CD and the disc check, digitizing, getting music off an old iPod, burning on a Mac, USB drives, tape decks and printed covers. iPod support has been checked against genuine library files. If you try one, tell us how it went: nothing helps more.
+The software side is covered by automated tests, and **burning has been confirmed with a real USB burner** on Windows, as has filling a real iPod classic running Rockbox. Some features still need to be tried on real hardware: tracks without gaps, their names on the CD and the disc check, digitizing, getting music off an old iPod, burning on a Mac, USB drives, tape decks and printed covers. iPods running Apple's own software have been checked, model by model, against genuine library files, but not on a real device yet. If you try one, tell us how it went: nothing helps more.
 
 ## Legal
 

@@ -19,8 +19,9 @@ body:
       label: Hardware / Matériel
       description: Burner, iPod or tape deck model, if any.
   - type: input
+    id: version
     attributes:
       label: Platine version and system / Version et système
-      placeholder: Platine 1.19.0, Windows 11
+      placeholder: Platine 1.20.0, Windows 11
     validations:
       required: true

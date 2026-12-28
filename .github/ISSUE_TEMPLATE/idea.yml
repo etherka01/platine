@@ -1,0 +1,16 @@
+name: An idea / Une idée
+description: Something you'd like Platine to do, in English or French. Une fonction qui te manque, en anglais ou en français.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do? / Qu'aimerais-tu pouvoir faire ?
+      description: Tell us what you're trying to do, not just the button you imagine. Raconte ce que tu veux faire, pas seulement le bouton que tu imagines.
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: What for? / Pour quoi ?
+      options: [CD, iPod, MP3 / USB, Cassette, Cover or J-card / Pochette ou jaquette, Vinyl / Vinyle, Everything / Tout, Other / Autre]
