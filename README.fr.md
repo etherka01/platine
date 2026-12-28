@@ -39,7 +39,7 @@ Et en chemin :
 - Grave tes propres fichiers à partir des originaux, FLAC compris, sans jamais les modifier.
 - Dix polices pour le titre de tes pochettes. Ou dessine-les toi-même : exporte le gabarit, remplis-le dans Canva, Figma ou Photoshop, et Platine te montre ta création sur le boîtier avant de l’imprimer.
 - Rangement par énergie : montée, vague ou descente.
-- Chaque CD gravé reste sur une étagère, prêt à être regravé.
+- Chaque CD gravé reste sur une étagère : tu peux le regraver, ou refaire sa pochette quand tu veux. Elle dit aussi si c’est un CD-R ou un CD-RW réutilisable.
 - En français et en anglais, clair et sombre.
 
 <table>
@@ -107,8 +107,8 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 
 1. **Choisis un appareil** en haut de l’accueil : CD, iPod, MP3 ou Cassette.
 2. **Apporte ta musique**, comme tu préfères :
-   - **Compose ta playlist** : clique sur **Créer une playlist**, cherche un titre, un album ou un artiste, et coche. Les edits et les inédits que les catalogues ne connaissent pas viennent de YouTube et de SoundCloud.
-   - **Prends-la dans ton service de musique** : clique sur **Comment exporter ma playlist en CSV ?** et choisis Spotify, Deezer, Apple Music, YouTube Music ou un autre. Platine t’emmène au bon endroit, puis ouvre ta playlist dès que le fichier arrive dans tes téléchargements.
+   - **Compose ta playlist** : clique sur **Créer**, cherche un titre, un album ou un artiste, et coche. Les edits et les inédits que les catalogues ne connaissent pas viennent de YouTube et de SoundCloud.
+   - **Prends-la dans ton service de musique** : clique sur **Importer** et choisis Spotify, Deezer, Apple Music, YouTube Music ou un autre. Platine t’emmène au bon endroit, puis ouvre ta playlist dès que le fichier arrive dans tes téléchargements.
    - **Pars de tes propres fichiers** : glisse ton dossier dans la fenêtre. MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG et d’autres. Un dossier va directement sur le CD, à son nom.
 3. **Coche les titres que tu veux**, clique sur **Tout sélectionner**, ou laisse Platine remplir le disque. Les titres marqués *À vérifier* sont ceux où elle hésite : écoute, et choisis la bonne version.
 4. **Clique sur le bouton principal**, en bas à droite, et laisse-toi guider. **Réglages**, juste en dessous, rassemble les options du son et du disque.
@@ -117,11 +117,11 @@ Quand une nouvelle version sort, un bouton **Mettre à jour** apparaît dans Pla
 
 | Pour faire… | Il te faut |
 | --- | --- |
-| Un CD | Un **graveur CD/DVD** USB (un simple lecteur ne grave pas) et des **CD-R** vierges de 80 minutes. Évite les CD-RW et les DVD, beaucoup de platines ne les lisent pas. |
+| Un CD | Un **graveur CD/DVD** USB (un simple lecteur ne grave pas) et des **CD-R** vierges de 80 minutes. Un CD-RW marche aussi et se réutilise, mais beaucoup de platines ne le lisent pas. Les DVD ne conviennent pas. |
 | Un iPod | Son câble USB. Sous Windows, garde iTunes fermé pendant la copie. Les modèles sont plus bas. |
 | Des MP3 | Rien. Une clé USB ou une carte mémoire, si tu veux. |
 | Une cassette | Une platine avec une touche **REC**, un câble **mini-jack vers 2 RCA**, et une cassette vierge C60 ou C90. |
-| Un vinyle ou une cassette numérisés | Une platine USB, ou une platine reliée à l’entrée audio de l’ordinateur. Une platine vinyle sans préampli a besoin d’un boîtier phono. Et environ 5 Go libres le temps de l’enregistrement. |
+| Un vinyle ou une cassette numérisés | Une platine USB, ou un petit boîtier USB qui reçoit ses deux prises, rouge et blanche, avec une entrée PHONO si ta platine vinyle n’a pas de préampli. Platine te montre comment brancher. Et environ 5 Go libres le temps de l’enregistrement. |
 | Une pochette | Une imprimante réglée à **100 %**, sans ajuster à la page. |
 
 <details>

@@ -39,7 +39,7 @@ And along the way:
 - Burns your own files from the originals, FLAC included, and never changes them.
 - Offers ten typefaces for your cover titles. Or design covers yourself: export the template, fill it in Canva, Figma or Photoshop, and Platine shows your design on the case before printing it.
 - Sorts tracks by energy: build-up, wave or wind-down.
-- Keeps every burned CD on a shelf, ready to burn again.
+- Keeps every burned CD on a shelf: burn it again, or redo its cover whenever you like. It also tells you whether it's a CD-R or a reusable CD-RW.
 - In English and French, light and dark.
 
 <table>
@@ -107,8 +107,8 @@ When a new version is out, an **Update** button appears in Platine. If macOS ref
 
 1. **Pick a device** at the top of the home screen: CD, iPod, MP3 or Cassette.
 2. **Bring your music**, whichever way you like:
-   - **Build your playlist**: click **Create a playlist**, search for a song, an album or an artist, and tick. Edits and unreleased tracks that catalogs don't know come from YouTube and SoundCloud.
-   - **Take it from your music service**: click **How do I export my playlist to CSV?** and pick Spotify, Deezer, Apple Music, YouTube Music or another. Platine takes you to the right place, then opens your playlist as soon as the file lands in your downloads.
+   - **Build your playlist**: click **Create**, search for a song, an album or an artist, and tick. Edits and unreleased tracks that catalogs don't know come from YouTube and SoundCloud.
+   - **Take it from your music service**: click **Import** and pick Spotify, Deezer, Apple Music, YouTube Music or another. Platine takes you to the right place, then opens your playlist as soon as the file lands in your downloads.
    - **Start from your own files**: drop your folder onto the window. MP3, FLAC, WAV, AIFF, ALAC, WMA, OGG and more. A folder goes straight onto the CD, under its own name.
 3. **Tick the tracks you want**, click **Select all**, or let Platine fill the disc. Tracks marked *To check* are the ones it isn't sure about: listen and pick the right version.
 4. **Click the main button**, bottom right, and follow along. **Settings**, just below it, holds the options for the sound and the disc.
@@ -117,11 +117,11 @@ When a new version is out, an **Update** button appears in Platine. If macOS ref
 
 | To make… | You need |
 | --- | --- |
-| A CD | A USB **CD/DVD burner** (a plain reader can't burn) and blank 80-minute **CD-R** discs. Avoid CD-RW and DVDs, many players can't read them. |
+| A CD | A USB **CD/DVD burner** (a plain reader can't burn) and blank 80-minute **CD-R** discs. A CD-RW works too and can be reused, but many players can't read it. DVDs won't do. |
 | An iPod | Its USB cable. On Windows, keep iTunes closed while copying. See the models below. |
 | MP3s | Nothing. Optionally a USB drive or a memory card. |
 | A cassette | A tape deck with a **REC** button, a **3.5 mm to 2 RCA** cable, and a blank C60 or C90 tape. |
-| A digitized record or tape | A USB turntable, or a turntable or tape deck connected to your computer's audio input. A turntable without a preamp needs a phono box. And about 5 GB free while recording. |
+| A digitized record or tape | A USB turntable, or a small USB box that takes its two plugs, red and white, with a PHONO input if your turntable has no preamp. Platine shows you how to connect it. And about 5 GB free while recording. |
 | A cover | A printer set to **100%**, without fitting to the page. |
 
 <details>
